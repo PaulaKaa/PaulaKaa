@@ -19,7 +19,8 @@ I'm currently studing information technology in Oulu university Applied Sciences
 ### Arduino Speed tester
 ### Riihimaatti - ATM
 ### Movie database
-### AskellinApp
+### AskellinApp - a sports trackering apps for smart phones
+### Omatahti - asynchronous rehabilitation model prototype (vibe code)
 
 <!--
 **PaulaKaa/PaulaKaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
